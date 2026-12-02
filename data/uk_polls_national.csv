@@ -1,4 +1,5 @@
 date,pollster,client,area,sample_size,Lab,Con,Ref,LD,Grn,SNP,PC,RB,Others,survey_start
+2026-11-30,YouGov,The Times/Sky News,GB,2255,25.0,23.0,22.0,11.0,10.0,3.0,1.0,3.0,2.0,2026-11-29
 2026-11-30,Deltapoll,N/A,GB,2076,33.0,22.0,22.0,8.0,8.0,3.0,1.0,,3.0,2026-11-27
 2026-11-27,Survation,N/A,UK,2009,28.0,22.0,23.0,10.0,8.0,3.0,1.0,2.0,4.0,2026-11-26
 2026-11-26,Find Out Now,N/A,GB,2874,26.0,21.0,21.0,9.0,12.0,3.0,1.0,,7.0,2026-11-25
